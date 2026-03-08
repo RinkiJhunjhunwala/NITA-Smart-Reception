@@ -1,0 +1,5 @@
+taipy
+opencv-python-headless
+pytesseract
+pandas
+python-dotenv
